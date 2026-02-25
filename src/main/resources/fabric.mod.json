@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "auto_stun_slam",
+  "version": "${version}",
+  "name": "Auto Stun Slam",
+  "description": "Automatically breaks shields with an axe then follows up with a mace strike when you attack.",
+  "authors": ["You"],
+  "license": "MIT",
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.autostunslam.AutoStunSlamMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

@@ -1,0 +1,18 @@
+/.gradle/
+/build/
+/out/
+/run/
+/logs/
+/classes/
+/bin/
+
+# IntelliJ / Eclipse
+/.idea/
+/.vscode/
+/*.iml
+/.classpath
+/.project
+/.settings/
+
+# OS
+*.DS_Store
